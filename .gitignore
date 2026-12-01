@@ -21,9 +21,14 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variable files
+.env
 .env.*.local
+.env.local
+.env.development
 .env.development.local
+.env.production
 .env.production.local
+.env.test
 .env.test.local
 
 # Vercel deployment
@@ -43,4 +48,3 @@ app/generated/prisma/
 *.db
 
 
-config.bat
